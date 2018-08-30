@@ -20,4 +20,8 @@
 3. Add city search capability, so users can see weather information from other cities
 4. Add a preferences pane to store the default city for the user
 5. Improve the UX of the app with Angular Material
+6. Add HTML5 GeoLocation support
+7. Use local storage to cache preferences
+8. Add user authentication, so user's can retrieve data from any browser
+9. Create a mock up for the app
 
